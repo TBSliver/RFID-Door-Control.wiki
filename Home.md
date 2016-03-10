@@ -6,4 +6,4 @@ There are three parts of this codebase:
 * Door-Control - This is the client side code for retrieveing the codes for the door
 * Door-Interface - this is the RFID Reading interface code, which uses the codes retrieved from the Door-Control.
 
-[Client Schema](Client_Schema)
+[Client Schema](Client Schema)
